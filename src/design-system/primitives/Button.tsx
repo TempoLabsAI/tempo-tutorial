@@ -6,6 +6,7 @@ export type ButtonVariant =
   | "secondary"
   | "ghost"
   | "destructive"
+  | "outline"
   | "outline-solid"
   | "ink";
 export type ButtonSize = "sm" | "md" | "lg";
@@ -23,7 +24,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  *  outline  → white with grey border (standard secondary)
  *  ghost    → transparent until hover (used for inline links)
  */
-const variantClasses: Record<ButtonVariant, string> = {
+const variantClasses: Partial<Record<ButtonVariant, string>> = {
   primary:
     "bg-accent hover:bg-accent-hover active:bg-accent-press text-white shadow-xs hover:shadow-sm",
   ink:

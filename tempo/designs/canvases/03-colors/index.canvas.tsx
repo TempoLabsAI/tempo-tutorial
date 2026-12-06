@@ -267,7 +267,7 @@ function IconSwatch({
   value: string;
   surface?: string;
   note?: string;
-  icon?: React.ComponentType<{ size?: number; strokeWidth?: number; color?: string }>;
+  icon?: React.ComponentType<{ size?: string | number; strokeWidth?: string | number; color?: string }>;
 }) {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>

@@ -36,7 +36,7 @@ export default defineConfig({
         tempoRoot,
         "node_modules/react/jsx-runtime.js",
       ),
-      "framer-motion": path.resolve(tempoRoot, "node_modules/framer-motion"),
+      "framer-motion": path.resolve(projectRoot, "node_modules/framer-motion"),
     },
     dedupe: ["react", "react-dom", "framer-motion", "react-router-dom", "react/jsx-runtime", "react/jsx-dev-runtime", "tempo-sdk"],
   },
