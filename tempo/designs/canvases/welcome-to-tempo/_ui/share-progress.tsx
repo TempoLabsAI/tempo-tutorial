@@ -86,6 +86,12 @@ export interface ShareProgressProps {
    * The default here is for outside callers only and matches a `p-4` surface.
    */
   bleed?: number;
+  /**
+   * Tutorial canvas only (not in the design-system original): hold still as
+   * under reduced motion. The tutorial plays its clips only while a board is
+   * played.
+   */
+  still?: boolean;
 }
 
 const MONO_FONT =
@@ -315,9 +321,11 @@ export function ShareProgress({
   label,
   accentToken,
   bleed = 16,
+  still = false,
 }: ShareProgressProps): React.ReactElement {
   ensureShareProgressKeyframes();
-  const reducedMotion = usePrefersReducedMotion();
+  const prefersReduced = usePrefersReducedMotion();
+  const reducedMotion = prefersReduced || still;
   const accent = `var(${accentToken})`;
 
   // Plays only while motion is allowed; reduced motion holds the first frame.
@@ -695,10 +703,12 @@ export function CheckingState({
   detail,
   contentType = "canvas",
   bleed,
+  still,
 }: {
   detail?: string | null;
   contentType?: "canvas" | "prd" | "issue";
   bleed: number;
+  still?: boolean;
 }) {
   return (
     <ShareProgress
@@ -711,6 +721,7 @@ export function CheckingState({
       label={detail ?? "Checking project status..."}
       accentToken={SHARE_LOADING_ACCENT_TOKEN[contentType]}
       bleed={bleed}
+      still={still}
     />
   );
 }
