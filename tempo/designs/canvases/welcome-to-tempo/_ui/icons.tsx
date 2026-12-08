@@ -87,6 +87,16 @@ export const FileText = createIcon("file-text", [
   ["path", { d: "M16 13H8" }],
   ["path", { d: "M16 17H8" }],
 ]);
+export const FolderPlus = createIcon("folder-plus", [
+  ["path", { d: "M12 10v6" }],
+  ["path", { d: "M9 13h6" }],
+  [
+    "path",
+    {
+      d: "M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z",
+    },
+  ],
+]);
 export const Frame = createIcon("frame", [
   ["line", { x1: "22", x2: "2", y1: "6", y2: "6" }],
   ["line", { x1: "22", x2: "2", y1: "18", y2: "18" }],

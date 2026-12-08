@@ -1,28 +1,30 @@
 import type { ReactNode } from "react";
 
 /**
- * A physical keyboard key (OS hardware, not Tempo UI), drawn at native size
+ * A keyboard key (OS hardware, not Tempo UI), drawn flat and at native size
  * so it stays crisp. The design-system Kbd is an inline shortcut hint and
  * gets blurry and thin-bordered when scaled up, so the big tutorial keys use
  * this instead.
  */
 
 type KeycapTone = "dark" | "light";
-type KeycapSize = "md" | "lg";
+type KeycapSize = "sm" | "md" | "lg";
 
 const TONE: Record<
   KeycapTone,
   { cap: string; face: string; glyph: string; label: string }
 > = {
   dark: {
-    cap: "bg-[linear-gradient(180deg,#3A3A3E_0%,#26262A_100%)] border border-black/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.16),inset_0_-3px_0_rgba(0,0,0,0.45),0_2px_0_#0E0E10,0_14px_28px_-6px_rgba(0,0,0,0.55)]",
-    face: "bg-[linear-gradient(180deg,rgba(255,255,255,0.07)_0%,rgba(255,255,255,0)_70%)] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.04)]",
+    // Flat: one even fill, a hairline edge and a thin lip underneath. No
+    // bezel and no raised face.
+    cap: "bg-[#242428] border border-white/[0.09] shadow-[0_2px_0_rgba(0,0,0,0.45)]",
+    face: "",
     glyph: "text-white/90",
     label: "text-white/50",
   },
   light: {
-    cap: "bg-[linear-gradient(180deg,#FFFFFF_0%,#ECEAE6_100%)] border border-black/10 shadow-[inset_0_1px_0_rgba(255,255,255,1),inset_0_-3px_0_rgba(0,0,0,0.08),0_2px_0_rgba(0,0,0,0.12),0_14px_28px_-6px_rgba(0,0,0,0.3)]",
-    face: "bg-[linear-gradient(180deg,rgba(255,255,255,0.8)_0%,rgba(255,255,255,0)_70%)]",
+    cap: "bg-[#F4F3F0] border border-black/10 shadow-[0_2px_0_rgba(0,0,0,0.12)]",
+    face: "",
     glyph: "text-[#1C1C1E]",
     label: "text-black/45",
   },
@@ -39,12 +41,20 @@ const SIZE: Record<
     label: string;
   }
 > = {
+  sm: {
+    square: "h-[44px] w-[44px]",
+    wide: "h-[44px] w-[56px]",
+    radius: "rounded-[10px]",
+    faceRadius: "rounded-[6px]",
+    glyph: "text-[17px]",
+    label: "text-[8px]",
+  },
   md: {
-    square: "h-[64px] w-[64px]",
-    wide: "h-[64px] w-[80px]",
-    radius: "rounded-[14px]",
+    square: "h-[52px] w-[52px]",
+    wide: "h-[52px] w-[68px]",
+    radius: "rounded-[11px]",
     faceRadius: "rounded-[9px]",
-    glyph: "text-[24px]",
+    glyph: "text-[20px]",
     label: "text-[9px]",
   },
   lg: {
@@ -95,7 +105,7 @@ export function Keycap({
         : "";
   return (
     <span
-      className={`relative inline-flex shrink-0 select-none p-[5px] ${wide ? s.wide : s.square} ${s.radius} ${t.cap} ${pressClass}`}
+      className={`relative inline-flex shrink-0 select-none ${wide ? s.wide : s.square} ${s.radius} ${t.cap} ${pressClass}`}
     >
       <span
         className={`flex h-full w-full flex-col items-center justify-center gap-0.5 ${s.faceRadius} ${t.face}`}
