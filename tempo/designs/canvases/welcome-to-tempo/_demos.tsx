@@ -705,18 +705,19 @@ export function ReviewDemo() {
 
 /**
  * Add project: the real left sidebar, kept short so its Add project button
- * is the main thing in the picture, with that button marked. The preview
+ * (the folder icon beside "Projects") is the main thing in the picture, with
+ * that button marked. The preview
  * comes with a frame and outline of its own; the plate gives every demo the
  * same glass frame, so its own is taken off here.
  */
 export function AddProjectDemo() {
   return (
-    <div className="relative [&>div]:!h-[300px] [&>div]:!w-[248px] [&>div]:!border-0 [&>div]:!p-0 [&>div]:!shadow-none">
+    <div className="relative [&>div]:!h-[184px] [&>div]:!w-[248px] [&>div]:!border-0 [&>div]:!p-0 [&>div]:!shadow-none">
       <SidebarAddProjectPreview />
       {/* the one thing to click, marked the way the canvas marks a selection */}
       <span
         aria-hidden
-        className="pointer-events-none absolute inset-x-[7px] bottom-[6px] h-[36px] rounded-md border-[1.5px] border-[#02AFFC] shadow-[0_0_0_4px_rgba(2,175,252,0.2)]"
+        className="pointer-events-none absolute right-[4px] top-[4px] size-[32px] rounded-md border-[1.5px] border-[#02AFFC] shadow-[0_0_0_4px_rgba(2,175,252,0.2)]"
       />
     </div>
   );

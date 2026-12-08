@@ -1,9 +1,7 @@
 import type { ReactNode } from "react";
-import { Sparkles } from "./_ui/icons";
-import { Button } from "./_ui/primitives";
 import { usePlayMotion } from "./_playMode";
-import { requestImportDesigns } from "./_tutorialBridge";
 import type { Lesson, Step } from "./_content";
+import { ImportSources } from "./_importSources";
 import { Sky } from "./_sky";
 import { LandingHorizon } from "./_horizon";
 import { Board, Plate } from "./_kit";
@@ -220,29 +218,28 @@ export function ProjectLesson({ lesson }: { lesson: Lesson }) {
             {lesson.subtitle}
           </p>
         </div>
-        <Plate step={step} w={424} h={456} />
+        <Plate step={step} w={424} h={300} />
+      </div>
+
+      {/* bring designs you already have */}
+      <div className="border-t border-border-primary p-14">
+        <ImportSources />
       </div>
 
       {ending ? (
         <div className="relative h-[330px] overflow-hidden border-t border-border-primary">
           <Sky playing={moving} clear={[[30, 30, 990, 200]]} />
           <LandingHorizon x={507} y={250} reach={507} playing={moving} />
-          <div className="absolute inset-x-14 top-[52px] flex flex-row items-end justify-between gap-10">
-            <div className="flex flex-col gap-3">
-              <span className="text-[13px] font-medium uppercase tracking-[0.18em] text-text-secondary">
-                {ending.eyebrow}
-              </span>
-              <h3 className="whitespace-nowrap text-[48px] font-semibold leading-[54px] tracking-[-0.03em]">
-                {ending.title}
-              </h3>
-              <p className="whitespace-nowrap text-[17px] leading-[26px] text-text-secondary">
-                {ending.body}
-              </p>
-            </div>
-            <Button variant="primary" size="lg" onClick={requestImportDesigns}>
-              <Sparkles className="size-5" />
-              Import designs
-            </Button>
+          <div className="absolute inset-x-14 top-[52px] flex flex-col gap-3">
+            <span className="text-[13px] font-medium uppercase tracking-[0.18em] text-text-secondary">
+              {ending.eyebrow}
+            </span>
+            <h3 className="whitespace-nowrap text-[48px] font-semibold leading-[54px] tracking-[-0.03em]">
+              {ending.title}
+            </h3>
+            <p className="whitespace-nowrap text-[17px] leading-[26px] text-text-secondary">
+              {ending.body}
+            </p>
           </div>
         </div>
       ) : null}

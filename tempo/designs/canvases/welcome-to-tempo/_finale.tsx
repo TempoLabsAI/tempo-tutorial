@@ -1,5 +1,5 @@
 import * as React from "react";
-import { Plus, X } from "./_ui/icons";
+import { FolderPlus, X } from "./_ui/icons";
 import { Button } from "./_ui/primitives";
 import {
   ChatInputRichtext,
@@ -46,15 +46,15 @@ const tutorialProjects: SidebarProject[] = [
 ];
 
 /**
- * Tempo's real left sidebar (`LeftSidebar`) with the demo project in it and
- * the same "Add project" footer button WorkspacesPage passes as
- * `footerAction` (classes copied from there, shown in its hover state). In
- * the app that button calls `requestGuidedProjectSetup()`, which opens the
- * "Create or open a project" modal shown next to it.
+ * Tempo's left sidebar (`LeftSidebar`) with the demo project in it, under the
+ * app shell's "Projects" header. Add project is the folder icon at the
+ * header's right edge (LeftSidebar's projectsHeader, shown in its hover
+ * state). In the app it calls `requestGuidedProjectSetup()`, which opens the
+ * "Create or open a project" modal.
  */
 export function SidebarAddProjectPreview() {
   return (
-    <div className="relative h-[400px] w-[264px] overflow-hidden rounded-xl border border-border-primary bg-background p-2 text-foreground shadow-[0_24px_60px_rgba(10,10,40,0.45)] [border-width:0.5px]">
+    <div className="relative h-[184px] w-[264px] overflow-hidden rounded-xl border border-border-primary bg-background p-2 text-foreground shadow-[0_24px_60px_rgba(10,10,40,0.45)] [border-width:0.5px]">
       <LeftSidebar
         privateProjects={tutorialProjects}
         expandedWorkspaceIds={["workspace-tutorial"]}
@@ -64,17 +64,19 @@ export function SidebarAddProjectPreview() {
         onWorkspaceReorder={noop}
         onProjectReorder={noop}
         onChatReorder={noop}
-        footerAction={
+        headerTitle="Projects"
+        headerAction={
           <button
             type="button"
-            className="flex w-full min-w-0 cursor-pointer items-center gap-2 rounded-sm bg-surface-container px-1.5 py-1.5 text-body text-text-primary transition-colors"
+            aria-label="Add project"
+            title="Add project"
+            className="inline-flex size-6 cursor-pointer items-center justify-center rounded-sm bg-surface-container text-text-primary"
           >
-            <Plus className="size-3" />
-            <span className="truncate">Add project</span>
+            <FolderPlus className="size-3.5" />
           </button>
         }
       />
-      <span className="pointer-events-none absolute bottom-[2px] left-[132px] drop-shadow-[0_4px_8px_rgba(0,0,0,0.45)]">
+      <span className="pointer-events-none absolute left-[234px] top-[30px] drop-shadow-[0_4px_8px_rgba(0,0,0,0.45)]">
         <PointerCursor />
       </span>
     </div>

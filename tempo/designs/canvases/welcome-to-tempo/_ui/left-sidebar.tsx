@@ -1,8 +1,10 @@
 /**
  * Display replica of tempo-client's workspace `LeftSidebar`
- * (src/workspaces/components/LeftSidebar.tsx): the "Chats" header, one
- * project with an expanded workspace whose first chat is promoted onto the
- * workspace row and the rest nested under it, and the footer action. The
+ * (src/workspaces/components/LeftSidebar.tsx): the header (a title, "Chats"
+ * by default, and an optional action at its right edge, as the app shell's
+ * "Projects" header carries its Add project button), one project with an
+ * expanded workspace whose first chat is promoted onto the workspace row and
+ * the rest nested under it, and the footer action. The
  * tutorial shows it as a picture of the app's sidebar; drag-and-drop,
  * selection and menus are not wired.
  */
@@ -79,6 +81,8 @@ export function LeftSidebar({
   expandedWorkspaceIds = [],
   selectedWorkspaceId,
   footerAction,
+  headerTitle = "Chats",
+  headerAction,
 }: {
   privateProjects: SidebarProject[];
   expandedWorkspaceIds?: string[];
@@ -89,6 +93,8 @@ export function LeftSidebar({
   onProjectReorder?: () => void;
   onChatReorder?: () => void;
   footerAction?: ReactNode;
+  headerTitle?: string;
+  headerAction?: ReactNode;
 }) {
   return (
     <aside
@@ -98,8 +104,9 @@ export function LeftSidebar({
       <div className="shrink-0">
         <div className="flex h-11 items-center justify-between px-3">
           <span className="select-none truncate text-[13px] font-semibold leading-5 text-text-secondary">
-            Chats
+            {headerTitle}
           </span>
+          {headerAction}
         </div>
       </div>
       <div className="flex min-h-0 flex-1 flex-col border-t-[0.5px] border-border-secondary">

@@ -125,14 +125,14 @@ export const REAL_CODE: Lesson = {
     "Every element is part of your app. Edit it visually, inspect the source, or ask chat for a change.",
   steps: [
     {
-      title: "Real components, not copies",
-      body: "This sample project comes with its own components. Click one to select it: it is the real thing, so you can restyle it or drag it out. Connect your project later and yours show up the same way.",
+      title: "Your real components",
+      body: "These are this project's own components, the ones its app uses. Change one here and the app changes with it.",
       tint: "mint",
       Demo: AssetsDemo,
       size: [508, 225],
     },
     {
-      title: "Look under the hood",
+      title: "View code",
       body: (
         <>
           ⌘-click the button to select it, right-click, and choose{" "}
@@ -145,7 +145,7 @@ export const REAL_CODE: Lesson = {
       size: [508, 266],
     },
     {
-      title: "A little help from chat",
+      title: "Add context to chat",
       body: "⌘-click an element to select it, then press ⌘ L. Your selection travels with your message, so Tempo knows what to change.",
       note: "Try a small change. Then make it your own.",
       tint: "lilac",
@@ -195,18 +195,18 @@ export const SHARE: Lesson = {
 export const PROJECT: Lesson = {
   n: 5,
   title: "Start your own project",
-  subtitle: "Click Add project at the bottom of the left sidebar.",
+  subtitle: "Click the folder icon next to Projects, at the top of the left sidebar.",
   steps: [
     {
       tint: "lilac",
       Demo: AddProjectDemo,
-      size: [248, 300],
+      size: [248, 184],
       grow: 1.3,
     },
   ],
   ending: {
-    eyebrow: "End of the tour",
+    eyebrow: "You're ready",
     title: "What will you design?",
-    body: "Already have designs? Once your project is open, bring in a Figma file or screenshots.",
+    body: "Start a project and make it yours.",
   },
 };
