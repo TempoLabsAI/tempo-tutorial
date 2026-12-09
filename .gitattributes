@@ -1,2 +1,3 @@
 # Integrity-checked generated assets must be identical on every platform.
-/tempo/prebuilt/** -text
+/tempo/prebuilt/** -text linguist-generated=true
+/tempo/vite.config.ts text eol=lf

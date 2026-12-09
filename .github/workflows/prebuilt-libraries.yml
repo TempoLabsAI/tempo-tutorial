@@ -4,9 +4,15 @@ on:
   push:
     branches: [main]
     paths:
+      - package.json
+      - tempo/package.json
       - package-lock.json
       - tempo/package-lock.json
       - scripts/generate-prebuilt.mjs
+      - src/**
+      - tempo/designs/**
+      - tempo/components/**
+      - tempo/vite.config.ts
   workflow_dispatch:
 permissions:
   contents: read

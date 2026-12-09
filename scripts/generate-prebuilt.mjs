@@ -14,6 +14,8 @@ const readJson = async (file) => JSON.parse(await fs.readFile(file, "utf8"));
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const slash = (value) => value.split(path.sep).join("/");
 const manifest = await readJson(path.join(host, "package.json"));
+const appManifest = await readJson(path.join(root, "package.json"));
+const libraries = { ...appManifest.dependencies, ...manifest.dependencies };
 const observed = new Set();
 async function discover(directory) {
   let files;
@@ -27,7 +29,10 @@ async function discover(directory) {
         const spec = imported.fileName;
         const packageName = spec.startsWith("@") ? spec.split("/").slice(0, 2).join("/")
           : spec.split("/")[0];
-        if (Object.hasOwn(manifest.dependencies, packageName)) observed.add(spec);
+        if (Object.hasOwn(libraries, packageName)) observed.add(spec);
+        else if (!/^(?:[./]|@\/|~\/|node:|tempo-sdk(?:\/|$))/.test(spec)) {
+          throw new Error(`Unbundled library import ${spec} in ${slash(path.relative(root, full))}`);
+        }
       }
     }
   }
@@ -36,7 +41,7 @@ await discover(path.join(root, "src"));
 await discover(path.join(host, "designs"));
 await discover(path.join(host, "components"));
 const specs = [...new Set([
-  ...Object.keys(manifest.dependencies),
+  ...Object.keys(libraries),
   ...observed,
   "react-dom/client", "react/jsx-runtime", "react/jsx-dev-runtime",
 ])].sort();
@@ -127,6 +132,16 @@ async function lockInputs(directory, inputs) {
       owner = path.dirname(owner);
     }
   }
+  // Record every locked copy of a bundled package name, including existing
+  // optional tool copies. Adding another nested version must change validity.
+  const names = new Set(Object.values(packages).map((entry) => entry.name));
+  for (const [key, pinned] of Object.entries(lock.packages)) {
+    const name = key.split("node_modules/").at(-1);
+    if (names.has(name)) packages[key] = {
+      name, version: pinned.version,
+      ...(pinned.integrity ? { integrity: pinned.integrity } : {}),
+    };
+  }
   return Object.fromEntries(Object.entries(packages).sort(([a], [b]) => a.localeCompare(b)));
 }
 
@@ -145,6 +160,7 @@ outputs.set("LICENSES.txt", Buffer.from([...licenses].sort(([a], [b]) => a.local
   .map(([name, text]) => `${name}\n${"=".repeat(name.length)}\n${text}`).join("\n\n")));
 const descriptor = {
   formatVersion: 1,
+  configHash: digest(await fs.readFile(path.join(host, "vite.config.ts"))),
   host: {
     version: 1, framework: "react",
     reactMajor: Number(manifest.dependencies.react.match(/\d+/)?.[0]),

@@ -25,6 +25,10 @@ test("every shipped file is covered by its manifest and the library set stays sm
 test("both lockfiles pin every bundled package; SDK and build tools stay outside", async () => {
   for (const [file, entries] of Object.entries(manifest.lockfiles)) {
     const lock = await read(path.join(root, file));
+    const names = new Set(Object.values(entries).map((entry) => entry.name));
+    for (const key of Object.keys(lock.packages)) {
+      if (names.has(key.split("node_modules/").at(-1))) assert.ok(entries[key], key);
+    }
     for (const [key, expected] of Object.entries(entries)) {
       assert.equal(lock.packages[key].version, expected.version, `${file}: ${key}`);
       assert.equal(lock.packages[key].integrity, expected.integrity, `${file}: ${key}`);
@@ -60,4 +64,24 @@ test("every declared library entry loads without installed project modules", asy
   for (const name of Object.keys(manifest.imports)) await load(name);
   assert.equal(typeof (await load("react-dom/client")).createRoot, "function");
   assert.equal(typeof (await load("react")).useState, "function");
+});
+
+test("manifest preserves the exact user host configuration", async () => {
+  const config = await fs.readFile(path.join(root, "tempo/vite.config.ts"));
+  assert.equal(manifest.configHash, createHash("sha256").update(config).digest("hex"));
+});
+
+test("the PR check rejects new libraries and new library subpaths", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const probe = path.join(root, "src/prebuilt-coverage-probe.ts");
+  try {
+    for (const spec of ["unlisted-library", "react-dom/server"]) {
+      await fs.writeFile(probe, `import * as library from ${JSON.stringify(spec)}; console.log(library);\n`);
+      const result = spawnSync(process.execPath, ["scripts/generate-prebuilt.mjs", "--check"], {
+        cwd: root, encoding: "utf8",
+      });
+      assert.notEqual(result.status, 0, spec);
+      assert.match(result.stderr, /Unbundled library import|Prebuilt files are stale/);
+    }
+  } finally { await fs.rm(probe, { force: true }); }
 });
