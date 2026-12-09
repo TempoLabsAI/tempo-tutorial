@@ -2,7 +2,6 @@ import {fileURLToPath, pathToFileURL} from "node:url";
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {createRequire} from 'node:module';
-import {pathToFileURL} from 'node:url';
 const cache=process.env.SPIKE_CACHE || path.dirname(fileURLToPath(import.meta.url));
 const tutorial=path.join(cache,'tutorial');
 const source=path.join(tutorial,'tempo');
