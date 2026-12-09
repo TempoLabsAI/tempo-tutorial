@@ -196,3 +196,18 @@ Open any canvas in Tempo to see storyboards rendered live from the source code.
 - 8 listings across 7 countries (`src/data/listings.ts`)
 - 4 trips in mixed states (`src/data/trips.ts`)
 - 3 conversations with sample messages (`src/data/messages.ts`)
+# Prebuilt canvas libraries
+
+`tempo/prebuilt/` contains portable ES modules for the tutorial's libraries.
+Tempo can use them to show and edit the canvases while the ordinary npm install
+runs in the background. Tutorial source files remain live; they are never bundled
+here. Older Tempo releases ignore this directory.
+
+Run `npm ci` in both the root and `tempo/`, then `npm run prebuilt:generate` after
+changing library dependencies. `npm run prebuilt:check` verifies the committed
+files. PR checks run on Linux, macOS and Windows; changes to either lockfile on
+`main` automatically regenerate and commit the files. The manifest records only
+bundled packages, so an SDK-only update does not invalidate the libraries. The
+matching SDK and canvas build tools come from Tempo. npm install remains the
+source of truth for running the app and project commands.
+
