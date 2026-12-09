@@ -41,3 +41,5 @@ const imports=Object.fromEntries(specs.map(s=>[s,s.replaceAll('/','_')+'.js']));
 await fs.writeFile(path.join(out,'manifest.json'),JSON.stringify({format:1,imports},null,2)+'\n');
 async function inventory(dir){let files=0,bytes=0;for(const f of await fs.readdir(dir,{withFileTypes:true})){const p=path.join(dir,f.name);if(f.isDirectory()){let c=await inventory(p);files+=c.files;bytes+=c.bytes;}else {files++;bytes+=(await fs.stat(p)).size;}}return {files,bytes,MB:bytes/1e6};}
 console.log(JSON.stringify({tools:await inventory(tools),libraries:await inventory(out)},null,2));
+
+await build({entryPoints:[path.join(source,'.tempo-styles/host-styles.cjs')],bundle:true,platform:'node',format:'cjs',outfile:path.join(source,'.tempo/spike-styles.cjs')});
