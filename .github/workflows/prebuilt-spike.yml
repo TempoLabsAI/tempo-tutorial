@@ -1,0 +1,50 @@
+name: Prebuilt host spike
+on:
+  push:
+    branches: [spike/tutorial-prebuilt-host]
+permissions:
+  contents: read
+jobs:
+  measure:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Prepare fresh clone and runtime
+        run: |
+          echo "SPIKE_CACHE=$RUNNER_TEMP/prebuilt-spike" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/prebuilt-spike"
+          git clone --local . "$RUNNER_TEMP/prebuilt-spike/tutorial"
+          cd "$RUNNER_TEMP/prebuilt-spike"
+          npm pack @tempo-ai/mcp@0.0.161 --silent
+          tar -xzf tempo-ai-mcp-0.0.161.tgz
+          echo "TEMPO_SDK_RUNTIME_PATH=$RUNNER_TEMP/prebuilt-spike/package/dist/sdk-runtime" >> "$GITHUB_ENV"
+      - name: Measure normal install
+        run: |
+          node .spike/install.mjs
+      - name: Measure installed cold host
+        run: node .spike/spike-run.mjs > "$SPIKE_CACHE/baseline.json"
+        env:
+          SPIKE_MODE: baseline
+      - name: Build prebuilt libraries and bundled tools
+        run: node .spike/build-spike.mjs > "$SPIKE_CACHE/build.json"
+      - name: Remove installed modules and prepare generated host
+        run: node .spike/prepare-spike.mjs
+      - name: Measure prebuilt cold host
+        run: node .spike/spike-run.mjs > "$SPIKE_CACHE/prebuilt.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spike-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/prebuilt-spike/*.json
+            ${{ runner.temp }}/prebuilt-spike/*.log
