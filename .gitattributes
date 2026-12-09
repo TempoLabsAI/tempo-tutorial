@@ -1,0 +1,2 @@
+# Integrity-checked generated assets must be identical on every platform.
+/tempo/prebuilt/** -text
