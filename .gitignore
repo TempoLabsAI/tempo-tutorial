@@ -30,3 +30,6 @@ tempo/dist/
 
 # Local project-analysis cache; canvas configuration lives in tempo/.
 /tempo.config.json
+
+# App-generated local SDK metadata
+/.tempo/

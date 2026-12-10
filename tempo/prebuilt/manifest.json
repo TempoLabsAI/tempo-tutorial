@@ -1,0 +1,864 @@
+{
+  "formatVersion": 1,
+  "configHash": "a1066514cf0b876f83c084f403ffacb1fffdabf2b0c4761253684ab370c245d8",
+  "host": {
+    "version": 1,
+    "framework": "react",
+    "reactMajor": 18,
+    "tailwindMajor": 4
+  },
+  "imports": {
+    "@radix-ui/react-avatar": "@radix-ui_react-avatar.js",
+    "@radix-ui/react-dialog": "@radix-ui_react-dialog.js",
+    "@radix-ui/react-popover": "@radix-ui_react-popover.js",
+    "@radix-ui/react-separator": "@radix-ui_react-separator.js",
+    "@radix-ui/react-tabs": "@radix-ui_react-tabs.js",
+    "@radix-ui/react-tooltip": "@radix-ui_react-tooltip.js",
+    "clsx": "clsx.js",
+    "framer-motion": "framer-motion.js",
+    "lucide-react": "lucide-react.js",
+    "react": "react.js",
+    "react-dom": "react-dom.js",
+    "react-dom/client": "react-dom_client.js",
+    "react-router-dom": "react-router-dom.js",
+    "react/jsx-dev-runtime": "react_jsx-dev-runtime.js",
+    "react/jsx-runtime": "react_jsx-runtime.js",
+    "recharts": "recharts.js",
+    "tailwind-merge": "tailwind-merge.js"
+  },
+  "lockfiles": {
+    "package-lock.json": {
+      "node_modules/@babel/runtime": {
+        "name": "@babel/runtime",
+        "version": "7.29.14",
+        "integrity": "sha512-Y5tqevQaUAZhhj82BpYMNC1ssvLQTVAfwKdm8iy8qwmhvC2/CpcAu8OC+QEtjM7pMk7knx83u1Qj8gzkicyelw=="
+      },
+      "node_modules/@floating-ui/core": {
+        "name": "@floating-ui/core",
+        "version": "1.8.0",
+        "integrity": "sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ=="
+      },
+      "node_modules/@floating-ui/dom": {
+        "name": "@floating-ui/dom",
+        "version": "1.8.0",
+        "integrity": "sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg=="
+      },
+      "node_modules/@floating-ui/react-dom": {
+        "name": "@floating-ui/react-dom",
+        "version": "2.1.9",
+        "integrity": "sha512-JDjEFGCpImxDCA7JJKviA0M9+RtmJdj0m/NVU5IMgBK+AmZouAQQ7/+2GLH0GXXY0YMw9oXPB8hKdbPYg5QLYg=="
+      },
+      "node_modules/@floating-ui/utils": {
+        "name": "@floating-ui/utils",
+        "version": "0.2.12",
+        "integrity": "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="
+      },
+      "node_modules/@radix-ui/primitive": {
+        "name": "@radix-ui/primitive",
+        "version": "1.2.0",
+        "integrity": "sha512-KABY+VMIRPJL+Vyzv/335FEhXXD/xDv8BMb1kl48/aXJZMH0LtHCTx5ga5RnxaEP3nZHtmTLf1P9vanmFX46bw=="
+      },
+      "node_modules/@radix-ui/react-arrow": {
+        "name": "@radix-ui/react-arrow",
+        "version": "1.1.17",
+        "integrity": "sha512-67jjcVvxjXCCStnTW3Z+M7jmaFMuMR7M2JgpDzH4w7JSRrikmzhjfYgP/09ECb8n7whnsgh1ifJ+Ie96qEj+pQ=="
+      },
+      "node_modules/@radix-ui/react-avatar": {
+        "name": "@radix-ui/react-avatar",
+        "version": "1.3.1",
+        "integrity": "sha512-ssZOkfQNkFpYVmCPQlr978xSaU7moSrGXdwg4j2Xs2WlGl/1KsSZtfpK+WnLnx0Rwll1BAh6oUrAy/uR31SBvQ=="
+      },
+      "node_modules/@radix-ui/react-collection": {
+        "name": "@radix-ui/react-collection",
+        "version": "1.2.0",
+        "integrity": "sha512-+yiQzqcc7Sy7/5s0jrMCjpPRFB3538VNrXPWdTLZhE/SCfgEws4aI6lHWN/vvcnyhHndROWBzqmqB4QBrITZ9Q=="
+      },
+      "node_modules/@radix-ui/react-compose-refs": {
+        "name": "@radix-ui/react-compose-refs",
+        "version": "1.1.5",
+        "integrity": "sha512-+48PbAAbq3didjJxa+OaWY2ZwgAKsNiRGyeHKszblZMQ+kcpd9pAaT11cMkGEie0vsOi3QdeTE6d5Fe3Gn61kA=="
+      },
+      "node_modules/@radix-ui/react-context": {
+        "name": "@radix-ui/react-context",
+        "version": "1.3.0",
+        "integrity": "sha512-v5AYEocMISkbJ+1fTXzZpiFv7NRr3D2WiYbLIKf+FkmJ8VkP6d503eV2n34MFussHXY1pcoq3yfJiQH77dc4Mg=="
+      },
+      "node_modules/@radix-ui/react-dialog": {
+        "name": "@radix-ui/react-dialog",
+        "version": "1.3.1",
+        "integrity": "sha512-+0E4qvVTwjAWra9sEhJ+9BTsvHE00zkUuNw1VGh7S+Gc13dfYk+S1PVQdchWDj+XYHhAai7Z7IpzXVDCGsDplg=="
+      },
+      "node_modules/@radix-ui/react-direction": {
+        "name": "@radix-ui/react-direction",
+        "version": "1.2.0",
+        "integrity": "sha512-FtRA52a/r+LKStFT+neLUm+8vSe7wbzkbQGGeU8ixFiwC8NU14Evoq9ATECqL3eGbcUzJR4fyfA4KkK/q6dfqg=="
+      },
+      "node_modules/@radix-ui/react-dismissable-layer": {
+        "name": "@radix-ui/react-dismissable-layer",
+        "version": "1.2.1",
+        "integrity": "sha512-KIfDcAsx+oVylFZ4xryVKusJUrLLhTQmfnJW4kwk4Km5myvhHCrj04hnWWUC166+xD4DHdH8tQGylwYX1h6+Pg=="
+      },
+      "node_modules/@radix-ui/react-focus-guards": {
+        "name": "@radix-ui/react-focus-guards",
+        "version": "1.2.0",
+        "integrity": "sha512-MPm5R0iRGUDrDnPNxmLBkv+X7pN4XKzt+MbWJEuJQsH3NFH4omrbpXpucyYCCKTSt+na/ZxGhEWQrWTZ0285cA=="
+      },
+      "node_modules/@radix-ui/react-focus-scope": {
+        "name": "@radix-ui/react-focus-scope",
+        "version": "1.3.1",
+        "integrity": "sha512-ugeMhbXt4y5S2T1GnIqbWDKEN962PDwnX1fN0eKOOgf5f63Dh2mn8F1FUySlgW0iF6GiVsRF32DzuDIWTUyQJg=="
+      },
+      "node_modules/@radix-ui/react-id": {
+        "name": "@radix-ui/react-id",
+        "version": "1.1.4",
+        "integrity": "sha512-TMQp2llA+RYn7JcjnrMnz7wN4pcVttPZnRZo52PLQsoLVKzNlVwUeHmfePgTgRluXFvlD3GD5g5MOVVTJCO0qA=="
+      },
+      "node_modules/@radix-ui/react-popover": {
+        "name": "@radix-ui/react-popover",
+        "version": "1.3.1",
+        "integrity": "sha512-ZNxvXRx5W2Wos4fXCXb5lpdqN0Z5chf+mStOUOTr4ik7d+62MRvoe9rzCA/eGNg36lxXqSrKEKmwuZEcUrIstw=="
+      },
+      "node_modules/@radix-ui/react-popper": {
+        "name": "@radix-ui/react-popper",
+        "version": "1.4.0",
+        "integrity": "sha512-yCWRvLeGv9Pz3+efwHqGPp70mZ56r3kfIgQVF56Oj2aAa4uP/Tb+IE59wNcc+758rctqbCKx4LbK8II/r7Bn0Q=="
+      },
+      "node_modules/@radix-ui/react-portal": {
+        "name": "@radix-ui/react-portal",
+        "version": "1.2.0",
+        "integrity": "sha512-StX7xXnaRU41VvFtMm9zlhVGz8XF6GmWWTXftkQaY+tqVkbs/R9UmAp5mLzHHapk5hM9RMZQvO/3usyIP/g42g=="
+      },
+      "node_modules/@radix-ui/react-presence": {
+        "name": "@radix-ui/react-presence",
+        "version": "1.1.11",
+        "integrity": "sha512-Z7/atlkab36Z8hm+V8zYc79r0W+tiOB1o0tun1By94JyadkekLQmtEAnBSP9XKXBNQsStoStS4+gX10JpS5akA=="
+      },
+      "node_modules/@radix-ui/react-primitive": {
+        "name": "@radix-ui/react-primitive",
+        "version": "2.2.0",
+        "integrity": "sha512-HCTSPMNqv55Qk0IX4geJbpyXazmqulcimwuyjxTkKi29v+QZbG2Zho9BnbBq4YS2PF+KlNb2CXoLz66uUmblkg=="
+      },
+      "node_modules/@radix-ui/react-roving-focus": {
+        "name": "@radix-ui/react-roving-focus",
+        "version": "1.2.1",
+        "integrity": "sha512-UwraORzVUeEPMclhO1p0vz0qI+TbdDLO9i+FiOqhJyHKwdpCRCck9yVEscUnAMIzCiuNoQa8D4A9bIpOPXGt6Q=="
+      },
+      "node_modules/@radix-ui/react-separator": {
+        "name": "@radix-ui/react-separator",
+        "version": "1.2.0",
+        "integrity": "sha512-1jUAap0wZEqVP05Ou7kJgRxe/W+Qftng+rUNWGa0qkKbv9r5pWTG3E7a3ELKo2eJoHKMECnzuYrZpSyO1YgcYQ=="
+      },
+      "node_modules/@radix-ui/react-slot": {
+        "name": "@radix-ui/react-slot",
+        "version": "1.5.0",
+        "integrity": "sha512-tyYd9ddPXAysAbdbD9eYxgwpCSv6f3PncqVSNKQFSR5lcJVLz3cb/pANDoYrLiHBpXv7skortyUgGUWsYuPPFQ=="
+      },
+      "node_modules/@radix-ui/react-tabs": {
+        "name": "@radix-ui/react-tabs",
+        "version": "1.2.1",
+        "integrity": "sha512-hRoJlode+hg5ZNlR+3tkfkUliIybdTpD5lkAvHQ9yaXseGf7XVO9Ib2GPEIOuaJJbo7YWYbNpDDRfo8Dhf6/xA=="
+      },
+      "node_modules/@radix-ui/react-tooltip": {
+        "name": "@radix-ui/react-tooltip",
+        "version": "1.4.1",
+        "integrity": "sha512-NxLFGSFtZ78zVfcoOhTwR1xwqo5qx1Jh8Pw6FMZ9McCaqfRzz7/gIRahs2Oy5XlPgQ+8QkUcKbN5B0U44J/kCg=="
+      },
+      "node_modules/@radix-ui/react-use-callback-ref": {
+        "name": "@radix-ui/react-use-callback-ref",
+        "version": "1.1.5",
+        "integrity": "sha512-Y5GBf4NKeADoXI1geiMlMuMoURT3k9MizzzKhGb/m55H94aGigZ01PIpkvsO6lML13BA6XYAXSJ6gza7vTn5nw=="
+      },
+      "node_modules/@radix-ui/react-use-controllable-state": {
+        "name": "@radix-ui/react-use-controllable-state",
+        "version": "1.3.0",
+        "integrity": "sha512-TAcBI7bw2ljYCbv4+zuTSd6zICu8pRt6SDN2vJ/Z06K2MXh6I9WYFe/A9ovlFDtR5HVHGm5iDxDoABm/++dbKg=="
+      },
+      "node_modules/@radix-ui/react-use-effect-event": {
+        "name": "@radix-ui/react-use-effect-event",
+        "version": "0.0.5",
+        "integrity": "sha512-7cshFL8HGS/7HEiHH+9kL9HBwp2sa9yX18Knwek6KYWmXwM7pegMgta2AXMQKI+rq3JnfSj9x8wYqFMTdG1Jgg=="
+      },
+      "node_modules/@radix-ui/react-use-is-hydrated": {
+        "name": "@radix-ui/react-use-is-hydrated",
+        "version": "0.1.3",
+        "integrity": "sha512-umO/aJ+82CpOnhDZUTbILCQf7kU/g0iv+oGs/Q8jw7IkhWBzaEP4sA268PhFAJTFetbwp3ICc6ktpI4TqtxcIw=="
+      },
+      "node_modules/@radix-ui/react-use-layout-effect": {
+        "name": "@radix-ui/react-use-layout-effect",
+        "version": "1.1.4",
+        "integrity": "sha512-K20DkRkUwDnxEYMBPcg3Y6voLkEy5p5QQmszZgLngKKiC7dzBR/aEuK3w1qlx2JWDUNH6FluahYdgR3BP+QbYw=="
+      },
+      "node_modules/@radix-ui/react-use-size": {
+        "name": "@radix-ui/react-use-size",
+        "version": "1.1.5",
+        "integrity": "sha512-V1McDQkMGzgivwqdu7u96APs7oi0Jvj9LTzgq3WWrDZqxWdAqU9yZnZQqk5OizGFR8badUQwZsrlao7MOlWYOA=="
+      },
+      "node_modules/@radix-ui/react-visually-hidden": {
+        "name": "@radix-ui/react-visually-hidden",
+        "version": "1.2.13",
+        "integrity": "sha512-feijiN1oPk4rck4u9Dm9tsU4mT6Wp9oeEEhaz1WUEs1VuqLf8xzsFG+Qk+uWq6TnMH9O+WRECRg0NftyP9E4Fw=="
+      },
+      "node_modules/@remix-run/router": {
+        "name": "@remix-run/router",
+        "version": "1.23.4",
+        "integrity": "sha512-q7j5geK7xs3UJSdm9/iytUNclBnLmYx1EnSeCFXHPeutdqgIMeFeHtUZgS3EhlKxdBEAu8OwtJCwmLrEzpSs7Q=="
+      },
+      "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib": {
+        "name": "tslib",
+        "version": "2.8.1"
+      },
+      "node_modules/aria-hidden": {
+        "name": "aria-hidden",
+        "version": "1.2.6",
+        "integrity": "sha512-ik3ZgC9dY/lYVVM++OISsaYDeg1tb0VtP5uL3ouh1koGOaUMDPpbFIei4JkFimWUFPn90sbMNMXQAIVOlnYKJA=="
+      },
+      "node_modules/clsx": {
+        "name": "clsx",
+        "version": "2.1.1",
+        "integrity": "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA=="
+      },
+      "node_modules/d3-array": {
+        "name": "d3-array",
+        "version": "3.2.5",
+        "integrity": "sha512-Th8qGXoBalmWsstpkuhmBuTsBQIFqYOJtjlBvNVvBfJ8E3uYusBUwUR8HU20U0qKKQkgCvKyR1YjiozWadk5QA=="
+      },
+      "node_modules/d3-color": {
+        "name": "d3-color",
+        "version": "3.1.1",
+        "integrity": "sha512-lfab8x0Bj0UO7SNsY8dZSbNIA6ipbkE3X0NG9nqjCu6CfCHZseuDnOSJY7hidKrjpP++i1M2qT+FlAdPKYRilA=="
+      },
+      "node_modules/d3-format": {
+        "name": "d3-format",
+        "version": "3.1.3",
+        "integrity": "sha512-+F+/49swqmGuQJmSKnVMIDH/QkEFV5li9QRj0xm/KhyAUBv099O5PrvpQFxBp24PYph17Mnvt9mjKQV0ii0nMA=="
+      },
+      "node_modules/d3-interpolate": {
+        "name": "d3-interpolate",
+        "version": "3.0.2",
+        "integrity": "sha512-IRzGU62DtxhvsnSTWMQIdnoZ6gA+BCWwBon1EJI6SjoN595799b6z/QRBzXfFhE8iupUPp3042yBNo0STPqnzQ=="
+      },
+      "node_modules/d3-path": {
+        "name": "d3-path",
+        "version": "3.1.1",
+        "integrity": "sha512-jsbgV8zIT38ReB9O7X7gcLndTQRONSqNNd+oGIaTBdUug4r5jFmp0N6RY9R5GWbdUDucn0qoTGyfjapT4tDhcg=="
+      },
+      "node_modules/d3-scale": {
+        "name": "d3-scale",
+        "version": "4.0.3",
+        "integrity": "sha512-66cWobCNzcMvlfoaDHCxuIv9TBUWG1BLOWdv9kHHFuCr1JdqAWPvTmsaEYDD5NRMyWZ5+7u0GqiCDfMXMqh3hg=="
+      },
+      "node_modules/d3-shape": {
+        "name": "d3-shape",
+        "version": "3.2.1",
+        "integrity": "sha512-dm2o+lbKdzg9tY7GEag/dB9hcbodLfwkE/DkvqbELJXaMz0yKzWWhZqhbI7CKubukA7HnRyz0avdtvi7EPxPvw=="
+      },
+      "node_modules/d3-time": {
+        "name": "d3-time",
+        "version": "3.1.1",
+        "integrity": "sha512-Ze7rjrhMzdeulh0/hjcfFj7XLAHOfowtEMfsoG6DU866HPynQNW7Wfen6hzXcqKTv8XzxvF6Hzr5XD6bMHr2ug=="
+      },
+      "node_modules/d3-time-format": {
+        "name": "d3-time-format",
+        "version": "4.1.1",
+        "integrity": "sha512-22XaqjyCjpqgda20erhsOjGmC3vvYwTNYniKAd45W5UWLDF43moeOuV9qYpRqobIlsnK0UhnKZjUUJm3VgORUA=="
+      },
+      "node_modules/decimal.js-light": {
+        "name": "decimal.js-light",
+        "version": "2.5.1",
+        "integrity": "sha512-qIMFpTMZmny+MMIitAB6D7iVPEorVw6YQRWkvarTkT4tBeSLLiHzcwj6q0MmYSFCiVpiqPJTJEYIrpcPzVEIvg=="
+      },
+      "node_modules/detect-node-es": {
+        "name": "detect-node-es",
+        "version": "1.1.0",
+        "integrity": "sha512-ypdmJU/TbBby2Dxibuv7ZLW3Bs1QEmM7nHjEANfohJLvE0XVujisn1qPJcZxg+qDucsr+bP6fLD1rPS3AhJ7EQ=="
+      },
+      "node_modules/dom-helpers": {
+        "name": "dom-helpers",
+        "version": "5.2.1",
+        "integrity": "sha512-nRCa7CK3VTrM2NmGkIy4cbK7IZlgBE/PYMn55rrXefr5xXDP0LdtfPnblFDoVdcAfslJ7or6iqAUnx0CCGIWQA=="
+      },
+      "node_modules/eventemitter3": {
+        "name": "eventemitter3",
+        "version": "4.0.7",
+        "integrity": "sha512-8guHBZCwKnFhYdHr2ysuRWErTwhoN2X8XELRlrRwpmfeY2jjuUN4taQMsULKUVo1K4DvZl+0pgfyoysHxvmvEw=="
+      },
+      "node_modules/fast-equals": {
+        "name": "fast-equals",
+        "version": "5.4.5",
+        "integrity": "sha512-yKEpcFuRPu/pTQL2VB8YKE2yFldrLlIsoWtJeBnAdqEhvu21OgkFT0C8njf/xYc2LSZGEr3K9JGjthHJxnVLvQ=="
+      },
+      "node_modules/framer-motion": {
+        "name": "framer-motion",
+        "version": "11.18.2",
+        "integrity": "sha512-5F5Och7wrvtLVElIpclDT0CBzMVg3dL22B64aZwHtsIY8RB4mXICLrkajK4G9R+ieSAGcgrLeae2SeUTg2pr6w=="
+      },
+      "node_modules/get-nonce": {
+        "name": "get-nonce",
+        "version": "1.0.1",
+        "integrity": "sha512-FJhYRoDaiatfEkUK8HKlicmu/3SGFD51q3itKDGoSTysQJBnfOcxU5GxnhE1E6soB76MbT0MBtnKJuXyAx+96Q=="
+      },
+      "node_modules/lodash": {
+        "name": "lodash",
+        "version": "4.18.1",
+        "integrity": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="
+      },
+      "node_modules/lucide-react": {
+        "name": "lucide-react",
+        "version": "0.469.0",
+        "integrity": "sha512-28vvUnnKQ/dBwiCQtwJw7QauYnE7yd2Cyp4tTTJpvglX4EMpbflcdBgrgToX2j71B3YvugK/NH3BGUk+E/p/Fw=="
+      },
+      "node_modules/motion-dom": {
+        "name": "motion-dom",
+        "version": "11.18.1",
+        "integrity": "sha512-g76KvA001z+atjfxczdRtw/RXOM3OMSdd1f4DL77qCTF/+avrRJiawSG4yDibEQ215sr9kpinSlX2pCTJ9zbhw=="
+      },
+      "node_modules/motion-utils": {
+        "name": "motion-utils",
+        "version": "11.18.1",
+        "integrity": "sha512-49Kt+HKjtbJKLtgO/LKj9Ld+6vw9BjH5d9sc40R/kVyH8GLAXgT42M2NnuPcJNuA3s9ZfZBUcwIgpmZWGEE+hA=="
+      },
+      "node_modules/object-assign": {
+        "name": "object-assign",
+        "version": "4.1.1",
+        "integrity": "sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg=="
+      },
+      "node_modules/prop-types": {
+        "name": "prop-types",
+        "version": "15.8.1",
+        "integrity": "sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg=="
+      },
+      "node_modules/prop-types/node_modules/react-is": {
+        "name": "react-is",
+        "version": "16.13.1",
+        "integrity": "sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ=="
+      },
+      "node_modules/react": {
+        "name": "react",
+        "version": "18.3.1",
+        "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ=="
+      },
+      "node_modules/react-dom": {
+        "name": "react-dom",
+        "version": "18.3.1",
+        "integrity": "sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw=="
+      },
+      "node_modules/react-is": {
+        "name": "react-is",
+        "version": "18.3.1",
+        "integrity": "sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg=="
+      },
+      "node_modules/react-remove-scroll": {
+        "name": "react-remove-scroll",
+        "version": "2.7.2",
+        "integrity": "sha512-Iqb9NjCCTt6Hf+vOdNIZGdTiH1QSqr27H/Ek9sv/a97gfueI/5h1s3yRi1nngzMUaOOToin5dI1dXKdXiF+u0Q=="
+      },
+      "node_modules/react-remove-scroll-bar": {
+        "name": "react-remove-scroll-bar",
+        "version": "2.3.8",
+        "integrity": "sha512-9r+yi9+mgU33AKcj6IbT9oRCO78WriSj6t/cF8DWBZJ9aOGPOTEDvdUDz1FwKim7QXWwmHqtdHnRJfhAxEG46Q=="
+      },
+      "node_modules/react-router": {
+        "name": "react-router",
+        "version": "6.30.6",
+        "integrity": "sha512-5HfK7k5im7LTOB0EqCQmfvy4C13G92Ssj1VTmouTK3AJvyjKTnFuCV0vcMAD/JS+JC4DvDIBRrlAeJIFjh5VWg=="
+      },
+      "node_modules/react-router-dom": {
+        "name": "react-router-dom",
+        "version": "6.30.6",
+        "integrity": "sha512-0RHKZz7wwffvkU+2MFVT2NnjK44ssLEV+m0CAJaS2Ksmorrwj7WxH00jO0SOCW26/tINUnJHToXblDs33I38YQ=="
+      },
+      "node_modules/react-smooth": {
+        "name": "react-smooth",
+        "version": "4.0.4",
+        "integrity": "sha512-gnGKTpYwqL0Iii09gHobNolvX4Kiq4PKx6eWBCYYix+8cdw+cGo3do906l1NBPKkSWx1DghC1dlWG9L2uGd61Q=="
+      },
+      "node_modules/react-style-singleton": {
+        "name": "react-style-singleton",
+        "version": "2.2.3",
+        "integrity": "sha512-b6jSvxvVnyptAiLjbkWLE/lOnR4lfTtDAl+eUC7RZy+QQWc6wRzIV2CE6xBuMmDxc2qIihtDCZD5NPOFl7fRBQ=="
+      },
+      "node_modules/react-transition-group": {
+        "name": "react-transition-group",
+        "version": "4.4.5",
+        "integrity": "sha512-pZcd1MCJoiKiBR2NRxeCRg13uCXbydPnmB4EOeRrY7480qNWO8IIgQG6zlDkm6uRMsURXPuKq0GWtiM59a5Q6g=="
+      },
+      "node_modules/recharts": {
+        "name": "recharts",
+        "version": "2.15.4",
+        "integrity": "sha512-UT/q6fwS3c1dHbXv2uFgYJ9BMFHu3fwnd7AYZaEQhXuYQ4hgsxLvsUXzGdKeZrW5xopzDCvuA2N41WJ88I7zIw=="
+      },
+      "node_modules/recharts-scale": {
+        "name": "recharts-scale",
+        "version": "0.4.5",
+        "integrity": "sha512-kivNFO+0OcUNu7jQquLXAxz1FIwZj8nrj+YkOKc5694NbjCvcT6aSZiIzNzd2Kul4o4rTto8QVR9lMNtxD4G1w=="
+      },
+      "node_modules/scheduler": {
+        "name": "scheduler",
+        "version": "0.23.2",
+        "integrity": "sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ=="
+      },
+      "node_modules/tailwind-merge": {
+        "name": "tailwind-merge",
+        "version": "2.6.1",
+        "integrity": "sha512-Oo6tHdpZsGpkKG88HJ8RR1rg/RdnEkQEfMoEk2x1XRI3F1AxeU+ijRXpiVUF4UbLfcxxRGw6TbUINKYdWVsQTQ=="
+      },
+      "node_modules/tiny-invariant": {
+        "name": "tiny-invariant",
+        "version": "1.3.3",
+        "integrity": "sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg=="
+      },
+      "node_modules/tslib": {
+        "name": "tslib",
+        "version": "2.9.1",
+        "integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA=="
+      },
+      "node_modules/use-callback-ref": {
+        "name": "use-callback-ref",
+        "version": "1.3.3",
+        "integrity": "sha512-jQL3lRnocaFtu3V00JToYz/4QkNWswxijDaCVNZRiRTO3HQDLsdu1ZtmIUvV4yPp+rvWm5j0y0TG/S61cuijTg=="
+      },
+      "node_modules/use-sidecar": {
+        "name": "use-sidecar",
+        "version": "1.1.3",
+        "integrity": "sha512-Fedw0aZvkhynoPYlA5WXrMCAMm+nSWdZt6lzJQ7Ok8S6Q+VsHmHpRWndVRJ8Be0ZbkfPc5LRYH+5XrzXcEeLRQ=="
+      },
+      "node_modules/victory-vendor": {
+        "name": "victory-vendor",
+        "version": "36.9.2",
+        "integrity": "sha512-PnpQQMuxlwYdocC8fIJqVXvkeViHYzotI+NJrCuav0ZYFoq912ZHBk3mCeuj+5/VpodOjPe1z0Fk2ihgzlXqjQ=="
+      }
+    },
+    "tempo/package-lock.json": {
+      "node_modules/@babel/runtime": {
+        "name": "@babel/runtime",
+        "version": "7.29.14",
+        "integrity": "sha512-Y5tqevQaUAZhhj82BpYMNC1ssvLQTVAfwKdm8iy8qwmhvC2/CpcAu8OC+QEtjM7pMk7knx83u1Qj8gzkicyelw=="
+      },
+      "node_modules/@floating-ui/core": {
+        "name": "@floating-ui/core",
+        "version": "1.8.0",
+        "integrity": "sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ=="
+      },
+      "node_modules/@floating-ui/dom": {
+        "name": "@floating-ui/dom",
+        "version": "1.8.0",
+        "integrity": "sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg=="
+      },
+      "node_modules/@floating-ui/react-dom": {
+        "name": "@floating-ui/react-dom",
+        "version": "2.1.9",
+        "integrity": "sha512-JDjEFGCpImxDCA7JJKviA0M9+RtmJdj0m/NVU5IMgBK+AmZouAQQ7/+2GLH0GXXY0YMw9oXPB8hKdbPYg5QLYg=="
+      },
+      "node_modules/@floating-ui/utils": {
+        "name": "@floating-ui/utils",
+        "version": "0.2.12",
+        "integrity": "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="
+      },
+      "node_modules/@radix-ui/primitive": {
+        "name": "@radix-ui/primitive",
+        "version": "1.2.0",
+        "integrity": "sha512-KABY+VMIRPJL+Vyzv/335FEhXXD/xDv8BMb1kl48/aXJZMH0LtHCTx5ga5RnxaEP3nZHtmTLf1P9vanmFX46bw=="
+      },
+      "node_modules/@radix-ui/react-arrow": {
+        "name": "@radix-ui/react-arrow",
+        "version": "1.1.17",
+        "integrity": "sha512-67jjcVvxjXCCStnTW3Z+M7jmaFMuMR7M2JgpDzH4w7JSRrikmzhjfYgP/09ECb8n7whnsgh1ifJ+Ie96qEj+pQ=="
+      },
+      "node_modules/@radix-ui/react-avatar": {
+        "name": "@radix-ui/react-avatar",
+        "version": "1.3.1",
+        "integrity": "sha512-ssZOkfQNkFpYVmCPQlr978xSaU7moSrGXdwg4j2Xs2WlGl/1KsSZtfpK+WnLnx0Rwll1BAh6oUrAy/uR31SBvQ=="
+      },
+      "node_modules/@radix-ui/react-collection": {
+        "name": "@radix-ui/react-collection",
+        "version": "1.2.0",
+        "integrity": "sha512-+yiQzqcc7Sy7/5s0jrMCjpPRFB3538VNrXPWdTLZhE/SCfgEws4aI6lHWN/vvcnyhHndROWBzqmqB4QBrITZ9Q=="
+      },
+      "node_modules/@radix-ui/react-compose-refs": {
+        "name": "@radix-ui/react-compose-refs",
+        "version": "1.1.5",
+        "integrity": "sha512-+48PbAAbq3didjJxa+OaWY2ZwgAKsNiRGyeHKszblZMQ+kcpd9pAaT11cMkGEie0vsOi3QdeTE6d5Fe3Gn61kA=="
+      },
+      "node_modules/@radix-ui/react-context": {
+        "name": "@radix-ui/react-context",
+        "version": "1.3.0",
+        "integrity": "sha512-v5AYEocMISkbJ+1fTXzZpiFv7NRr3D2WiYbLIKf+FkmJ8VkP6d503eV2n34MFussHXY1pcoq3yfJiQH77dc4Mg=="
+      },
+      "node_modules/@radix-ui/react-dialog": {
+        "name": "@radix-ui/react-dialog",
+        "version": "1.3.1",
+        "integrity": "sha512-+0E4qvVTwjAWra9sEhJ+9BTsvHE00zkUuNw1VGh7S+Gc13dfYk+S1PVQdchWDj+XYHhAai7Z7IpzXVDCGsDplg=="
+      },
+      "node_modules/@radix-ui/react-direction": {
+        "name": "@radix-ui/react-direction",
+        "version": "1.2.0",
+        "integrity": "sha512-FtRA52a/r+LKStFT+neLUm+8vSe7wbzkbQGGeU8ixFiwC8NU14Evoq9ATECqL3eGbcUzJR4fyfA4KkK/q6dfqg=="
+      },
+      "node_modules/@radix-ui/react-dismissable-layer": {
+        "name": "@radix-ui/react-dismissable-layer",
+        "version": "1.2.1",
+        "integrity": "sha512-KIfDcAsx+oVylFZ4xryVKusJUrLLhTQmfnJW4kwk4Km5myvhHCrj04hnWWUC166+xD4DHdH8tQGylwYX1h6+Pg=="
+      },
+      "node_modules/@radix-ui/react-focus-guards": {
+        "name": "@radix-ui/react-focus-guards",
+        "version": "1.2.0",
+        "integrity": "sha512-MPm5R0iRGUDrDnPNxmLBkv+X7pN4XKzt+MbWJEuJQsH3NFH4omrbpXpucyYCCKTSt+na/ZxGhEWQrWTZ0285cA=="
+      },
+      "node_modules/@radix-ui/react-focus-scope": {
+        "name": "@radix-ui/react-focus-scope",
+        "version": "1.3.1",
+        "integrity": "sha512-ugeMhbXt4y5S2T1GnIqbWDKEN962PDwnX1fN0eKOOgf5f63Dh2mn8F1FUySlgW0iF6GiVsRF32DzuDIWTUyQJg=="
+      },
+      "node_modules/@radix-ui/react-id": {
+        "name": "@radix-ui/react-id",
+        "version": "1.1.4",
+        "integrity": "sha512-TMQp2llA+RYn7JcjnrMnz7wN4pcVttPZnRZo52PLQsoLVKzNlVwUeHmfePgTgRluXFvlD3GD5g5MOVVTJCO0qA=="
+      },
+      "node_modules/@radix-ui/react-popover": {
+        "name": "@radix-ui/react-popover",
+        "version": "1.3.1",
+        "integrity": "sha512-ZNxvXRx5W2Wos4fXCXb5lpdqN0Z5chf+mStOUOTr4ik7d+62MRvoe9rzCA/eGNg36lxXqSrKEKmwuZEcUrIstw=="
+      },
+      "node_modules/@radix-ui/react-popper": {
+        "name": "@radix-ui/react-popper",
+        "version": "1.4.0",
+        "integrity": "sha512-yCWRvLeGv9Pz3+efwHqGPp70mZ56r3kfIgQVF56Oj2aAa4uP/Tb+IE59wNcc+758rctqbCKx4LbK8II/r7Bn0Q=="
+      },
+      "node_modules/@radix-ui/react-portal": {
+        "name": "@radix-ui/react-portal",
+        "version": "1.2.0",
+        "integrity": "sha512-StX7xXnaRU41VvFtMm9zlhVGz8XF6GmWWTXftkQaY+tqVkbs/R9UmAp5mLzHHapk5hM9RMZQvO/3usyIP/g42g=="
+      },
+      "node_modules/@radix-ui/react-presence": {
+        "name": "@radix-ui/react-presence",
+        "version": "1.1.11",
+        "integrity": "sha512-Z7/atlkab36Z8hm+V8zYc79r0W+tiOB1o0tun1By94JyadkekLQmtEAnBSP9XKXBNQsStoStS4+gX10JpS5akA=="
+      },
+      "node_modules/@radix-ui/react-primitive": {
+        "name": "@radix-ui/react-primitive",
+        "version": "2.2.0",
+        "integrity": "sha512-HCTSPMNqv55Qk0IX4geJbpyXazmqulcimwuyjxTkKi29v+QZbG2Zho9BnbBq4YS2PF+KlNb2CXoLz66uUmblkg=="
+      },
+      "node_modules/@radix-ui/react-roving-focus": {
+        "name": "@radix-ui/react-roving-focus",
+        "version": "1.2.1",
+        "integrity": "sha512-UwraORzVUeEPMclhO1p0vz0qI+TbdDLO9i+FiOqhJyHKwdpCRCck9yVEscUnAMIzCiuNoQa8D4A9bIpOPXGt6Q=="
+      },
+      "node_modules/@radix-ui/react-separator": {
+        "name": "@radix-ui/react-separator",
+        "version": "1.2.0",
+        "integrity": "sha512-1jUAap0wZEqVP05Ou7kJgRxe/W+Qftng+rUNWGa0qkKbv9r5pWTG3E7a3ELKo2eJoHKMECnzuYrZpSyO1YgcYQ=="
+      },
+      "node_modules/@radix-ui/react-slot": {
+        "name": "@radix-ui/react-slot",
+        "version": "1.5.0",
+        "integrity": "sha512-tyYd9ddPXAysAbdbD9eYxgwpCSv6f3PncqVSNKQFSR5lcJVLz3cb/pANDoYrLiHBpXv7skortyUgGUWsYuPPFQ=="
+      },
+      "node_modules/@radix-ui/react-tabs": {
+        "name": "@radix-ui/react-tabs",
+        "version": "1.2.1",
+        "integrity": "sha512-hRoJlode+hg5ZNlR+3tkfkUliIybdTpD5lkAvHQ9yaXseGf7XVO9Ib2GPEIOuaJJbo7YWYbNpDDRfo8Dhf6/xA=="
+      },
+      "node_modules/@radix-ui/react-tooltip": {
+        "name": "@radix-ui/react-tooltip",
+        "version": "1.4.1",
+        "integrity": "sha512-NxLFGSFtZ78zVfcoOhTwR1xwqo5qx1Jh8Pw6FMZ9McCaqfRzz7/gIRahs2Oy5XlPgQ+8QkUcKbN5B0U44J/kCg=="
+      },
+      "node_modules/@radix-ui/react-use-callback-ref": {
+        "name": "@radix-ui/react-use-callback-ref",
+        "version": "1.1.5",
+        "integrity": "sha512-Y5GBf4NKeADoXI1geiMlMuMoURT3k9MizzzKhGb/m55H94aGigZ01PIpkvsO6lML13BA6XYAXSJ6gza7vTn5nw=="
+      },
+      "node_modules/@radix-ui/react-use-controllable-state": {
+        "name": "@radix-ui/react-use-controllable-state",
+        "version": "1.3.0",
+        "integrity": "sha512-TAcBI7bw2ljYCbv4+zuTSd6zICu8pRt6SDN2vJ/Z06K2MXh6I9WYFe/A9ovlFDtR5HVHGm5iDxDoABm/++dbKg=="
+      },
+      "node_modules/@radix-ui/react-use-effect-event": {
+        "name": "@radix-ui/react-use-effect-event",
+        "version": "0.0.5",
+        "integrity": "sha512-7cshFL8HGS/7HEiHH+9kL9HBwp2sa9yX18Knwek6KYWmXwM7pegMgta2AXMQKI+rq3JnfSj9x8wYqFMTdG1Jgg=="
+      },
+      "node_modules/@radix-ui/react-use-is-hydrated": {
+        "name": "@radix-ui/react-use-is-hydrated",
+        "version": "0.1.3",
+        "integrity": "sha512-umO/aJ+82CpOnhDZUTbILCQf7kU/g0iv+oGs/Q8jw7IkhWBzaEP4sA268PhFAJTFetbwp3ICc6ktpI4TqtxcIw=="
+      },
+      "node_modules/@radix-ui/react-use-layout-effect": {
+        "name": "@radix-ui/react-use-layout-effect",
+        "version": "1.1.4",
+        "integrity": "sha512-K20DkRkUwDnxEYMBPcg3Y6voLkEy5p5QQmszZgLngKKiC7dzBR/aEuK3w1qlx2JWDUNH6FluahYdgR3BP+QbYw=="
+      },
+      "node_modules/@radix-ui/react-use-size": {
+        "name": "@radix-ui/react-use-size",
+        "version": "1.1.5",
+        "integrity": "sha512-V1McDQkMGzgivwqdu7u96APs7oi0Jvj9LTzgq3WWrDZqxWdAqU9yZnZQqk5OizGFR8badUQwZsrlao7MOlWYOA=="
+      },
+      "node_modules/@radix-ui/react-visually-hidden": {
+        "name": "@radix-ui/react-visually-hidden",
+        "version": "1.2.13",
+        "integrity": "sha512-feijiN1oPk4rck4u9Dm9tsU4mT6Wp9oeEEhaz1WUEs1VuqLf8xzsFG+Qk+uWq6TnMH9O+WRECRg0NftyP9E4Fw=="
+      },
+      "node_modules/@remix-run/router": {
+        "name": "@remix-run/router",
+        "version": "1.23.4",
+        "integrity": "sha512-q7j5geK7xs3UJSdm9/iytUNclBnLmYx1EnSeCFXHPeutdqgIMeFeHtUZgS3EhlKxdBEAu8OwtJCwmLrEzpSs7Q=="
+      },
+      "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib": {
+        "name": "tslib",
+        "version": "2.8.1"
+      },
+      "node_modules/aria-hidden": {
+        "name": "aria-hidden",
+        "version": "1.2.6",
+        "integrity": "sha512-ik3ZgC9dY/lYVVM++OISsaYDeg1tb0VtP5uL3ouh1koGOaUMDPpbFIei4JkFimWUFPn90sbMNMXQAIVOlnYKJA=="
+      },
+      "node_modules/clsx": {
+        "name": "clsx",
+        "version": "2.1.1",
+        "integrity": "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA=="
+      },
+      "node_modules/d3-array": {
+        "name": "d3-array",
+        "version": "3.2.5",
+        "integrity": "sha512-Th8qGXoBalmWsstpkuhmBuTsBQIFqYOJtjlBvNVvBfJ8E3uYusBUwUR8HU20U0qKKQkgCvKyR1YjiozWadk5QA=="
+      },
+      "node_modules/d3-color": {
+        "name": "d3-color",
+        "version": "3.1.1",
+        "integrity": "sha512-lfab8x0Bj0UO7SNsY8dZSbNIA6ipbkE3X0NG9nqjCu6CfCHZseuDnOSJY7hidKrjpP++i1M2qT+FlAdPKYRilA=="
+      },
+      "node_modules/d3-format": {
+        "name": "d3-format",
+        "version": "3.1.3",
+        "integrity": "sha512-+F+/49swqmGuQJmSKnVMIDH/QkEFV5li9QRj0xm/KhyAUBv099O5PrvpQFxBp24PYph17Mnvt9mjKQV0ii0nMA=="
+      },
+      "node_modules/d3-interpolate": {
+        "name": "d3-interpolate",
+        "version": "3.0.2",
+        "integrity": "sha512-IRzGU62DtxhvsnSTWMQIdnoZ6gA+BCWwBon1EJI6SjoN595799b6z/QRBzXfFhE8iupUPp3042yBNo0STPqnzQ=="
+      },
+      "node_modules/d3-path": {
+        "name": "d3-path",
+        "version": "3.1.1",
+        "integrity": "sha512-jsbgV8zIT38ReB9O7X7gcLndTQRONSqNNd+oGIaTBdUug4r5jFmp0N6RY9R5GWbdUDucn0qoTGyfjapT4tDhcg=="
+      },
+      "node_modules/d3-scale": {
+        "name": "d3-scale",
+        "version": "4.0.3",
+        "integrity": "sha512-66cWobCNzcMvlfoaDHCxuIv9TBUWG1BLOWdv9kHHFuCr1JdqAWPvTmsaEYDD5NRMyWZ5+7u0GqiCDfMXMqh3hg=="
+      },
+      "node_modules/d3-shape": {
+        "name": "d3-shape",
+        "version": "3.2.1",
+        "integrity": "sha512-dm2o+lbKdzg9tY7GEag/dB9hcbodLfwkE/DkvqbELJXaMz0yKzWWhZqhbI7CKubukA7HnRyz0avdtvi7EPxPvw=="
+      },
+      "node_modules/d3-time": {
+        "name": "d3-time",
+        "version": "3.1.1",
+        "integrity": "sha512-Ze7rjrhMzdeulh0/hjcfFj7XLAHOfowtEMfsoG6DU866HPynQNW7Wfen6hzXcqKTv8XzxvF6Hzr5XD6bMHr2ug=="
+      },
+      "node_modules/d3-time-format": {
+        "name": "d3-time-format",
+        "version": "4.1.1",
+        "integrity": "sha512-22XaqjyCjpqgda20erhsOjGmC3vvYwTNYniKAd45W5UWLDF43moeOuV9qYpRqobIlsnK0UhnKZjUUJm3VgORUA=="
+      },
+      "node_modules/decimal.js-light": {
+        "name": "decimal.js-light",
+        "version": "2.5.1",
+        "integrity": "sha512-qIMFpTMZmny+MMIitAB6D7iVPEorVw6YQRWkvarTkT4tBeSLLiHzcwj6q0MmYSFCiVpiqPJTJEYIrpcPzVEIvg=="
+      },
+      "node_modules/detect-node-es": {
+        "name": "detect-node-es",
+        "version": "1.1.0",
+        "integrity": "sha512-ypdmJU/TbBby2Dxibuv7ZLW3Bs1QEmM7nHjEANfohJLvE0XVujisn1qPJcZxg+qDucsr+bP6fLD1rPS3AhJ7EQ=="
+      },
+      "node_modules/dom-helpers": {
+        "name": "dom-helpers",
+        "version": "5.2.1",
+        "integrity": "sha512-nRCa7CK3VTrM2NmGkIy4cbK7IZlgBE/PYMn55rrXefr5xXDP0LdtfPnblFDoVdcAfslJ7or6iqAUnx0CCGIWQA=="
+      },
+      "node_modules/eventemitter3": {
+        "name": "eventemitter3",
+        "version": "4.0.7",
+        "integrity": "sha512-8guHBZCwKnFhYdHr2ysuRWErTwhoN2X8XELRlrRwpmfeY2jjuUN4taQMsULKUVo1K4DvZl+0pgfyoysHxvmvEw=="
+      },
+      "node_modules/fast-equals": {
+        "name": "fast-equals",
+        "version": "5.4.5",
+        "integrity": "sha512-yKEpcFuRPu/pTQL2VB8YKE2yFldrLlIsoWtJeBnAdqEhvu21OgkFT0C8njf/xYc2LSZGEr3K9JGjthHJxnVLvQ=="
+      },
+      "node_modules/framer-motion": {
+        "name": "framer-motion",
+        "version": "11.18.2",
+        "integrity": "sha512-5F5Och7wrvtLVElIpclDT0CBzMVg3dL22B64aZwHtsIY8RB4mXICLrkajK4G9R+ieSAGcgrLeae2SeUTg2pr6w=="
+      },
+      "node_modules/get-nonce": {
+        "name": "get-nonce",
+        "version": "1.0.1",
+        "integrity": "sha512-FJhYRoDaiatfEkUK8HKlicmu/3SGFD51q3itKDGoSTysQJBnfOcxU5GxnhE1E6soB76MbT0MBtnKJuXyAx+96Q=="
+      },
+      "node_modules/lodash": {
+        "name": "lodash",
+        "version": "4.18.1",
+        "integrity": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="
+      },
+      "node_modules/lucide-react": {
+        "name": "lucide-react",
+        "version": "0.469.0",
+        "integrity": "sha512-28vvUnnKQ/dBwiCQtwJw7QauYnE7yd2Cyp4tTTJpvglX4EMpbflcdBgrgToX2j71B3YvugK/NH3BGUk+E/p/Fw=="
+      },
+      "node_modules/motion-dom": {
+        "name": "motion-dom",
+        "version": "11.18.1",
+        "integrity": "sha512-g76KvA001z+atjfxczdRtw/RXOM3OMSdd1f4DL77qCTF/+avrRJiawSG4yDibEQ215sr9kpinSlX2pCTJ9zbhw=="
+      },
+      "node_modules/motion-utils": {
+        "name": "motion-utils",
+        "version": "11.18.1",
+        "integrity": "sha512-49Kt+HKjtbJKLtgO/LKj9Ld+6vw9BjH5d9sc40R/kVyH8GLAXgT42M2NnuPcJNuA3s9ZfZBUcwIgpmZWGEE+hA=="
+      },
+      "node_modules/object-assign": {
+        "name": "object-assign",
+        "version": "4.1.1",
+        "integrity": "sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg=="
+      },
+      "node_modules/prop-types": {
+        "name": "prop-types",
+        "version": "15.8.1",
+        "integrity": "sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg=="
+      },
+      "node_modules/prop-types/node_modules/react-is": {
+        "name": "react-is",
+        "version": "16.13.1",
+        "integrity": "sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ=="
+      },
+      "node_modules/react": {
+        "name": "react",
+        "version": "18.3.1",
+        "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ=="
+      },
+      "node_modules/react-dom": {
+        "name": "react-dom",
+        "version": "18.3.1",
+        "integrity": "sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw=="
+      },
+      "node_modules/react-is": {
+        "name": "react-is",
+        "version": "18.3.1",
+        "integrity": "sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg=="
+      },
+      "node_modules/react-remove-scroll": {
+        "name": "react-remove-scroll",
+        "version": "2.7.2",
+        "integrity": "sha512-Iqb9NjCCTt6Hf+vOdNIZGdTiH1QSqr27H/Ek9sv/a97gfueI/5h1s3yRi1nngzMUaOOToin5dI1dXKdXiF+u0Q=="
+      },
+      "node_modules/react-remove-scroll-bar": {
+        "name": "react-remove-scroll-bar",
+        "version": "2.3.8",
+        "integrity": "sha512-9r+yi9+mgU33AKcj6IbT9oRCO78WriSj6t/cF8DWBZJ9aOGPOTEDvdUDz1FwKim7QXWwmHqtdHnRJfhAxEG46Q=="
+      },
+      "node_modules/react-router": {
+        "name": "react-router",
+        "version": "6.30.6",
+        "integrity": "sha512-5HfK7k5im7LTOB0EqCQmfvy4C13G92Ssj1VTmouTK3AJvyjKTnFuCV0vcMAD/JS+JC4DvDIBRrlAeJIFjh5VWg=="
+      },
+      "node_modules/react-router-dom": {
+        "name": "react-router-dom",
+        "version": "6.30.6",
+        "integrity": "sha512-0RHKZz7wwffvkU+2MFVT2NnjK44ssLEV+m0CAJaS2Ksmorrwj7WxH00jO0SOCW26/tINUnJHToXblDs33I38YQ=="
+      },
+      "node_modules/react-smooth": {
+        "name": "react-smooth",
+        "version": "4.0.4",
+        "integrity": "sha512-gnGKTpYwqL0Iii09gHobNolvX4Kiq4PKx6eWBCYYix+8cdw+cGo3do906l1NBPKkSWx1DghC1dlWG9L2uGd61Q=="
+      },
+      "node_modules/react-style-singleton": {
+        "name": "react-style-singleton",
+        "version": "2.2.3",
+        "integrity": "sha512-b6jSvxvVnyptAiLjbkWLE/lOnR4lfTtDAl+eUC7RZy+QQWc6wRzIV2CE6xBuMmDxc2qIihtDCZD5NPOFl7fRBQ=="
+      },
+      "node_modules/react-transition-group": {
+        "name": "react-transition-group",
+        "version": "4.4.5",
+        "integrity": "sha512-pZcd1MCJoiKiBR2NRxeCRg13uCXbydPnmB4EOeRrY7480qNWO8IIgQG6zlDkm6uRMsURXPuKq0GWtiM59a5Q6g=="
+      },
+      "node_modules/recharts": {
+        "name": "recharts",
+        "version": "2.15.4",
+        "integrity": "sha512-UT/q6fwS3c1dHbXv2uFgYJ9BMFHu3fwnd7AYZaEQhXuYQ4hgsxLvsUXzGdKeZrW5xopzDCvuA2N41WJ88I7zIw=="
+      },
+      "node_modules/recharts-scale": {
+        "name": "recharts-scale",
+        "version": "0.4.5",
+        "integrity": "sha512-kivNFO+0OcUNu7jQquLXAxz1FIwZj8nrj+YkOKc5694NbjCvcT6aSZiIzNzd2Kul4o4rTto8QVR9lMNtxD4G1w=="
+      },
+      "node_modules/scheduler": {
+        "name": "scheduler",
+        "version": "0.23.2",
+        "integrity": "sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ=="
+      },
+      "node_modules/tailwind-merge": {
+        "name": "tailwind-merge",
+        "version": "2.6.1",
+        "integrity": "sha512-Oo6tHdpZsGpkKG88HJ8RR1rg/RdnEkQEfMoEk2x1XRI3F1AxeU+ijRXpiVUF4UbLfcxxRGw6TbUINKYdWVsQTQ=="
+      },
+      "node_modules/tiny-invariant": {
+        "name": "tiny-invariant",
+        "version": "1.3.3",
+        "integrity": "sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg=="
+      },
+      "node_modules/tslib": {
+        "name": "tslib",
+        "version": "2.9.1",
+        "integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA=="
+      },
+      "node_modules/use-callback-ref": {
+        "name": "use-callback-ref",
+        "version": "1.3.3",
+        "integrity": "sha512-jQL3lRnocaFtu3V00JToYz/4QkNWswxijDaCVNZRiRTO3HQDLsdu1ZtmIUvV4yPp+rvWm5j0y0TG/S61cuijTg=="
+      },
+      "node_modules/use-sidecar": {
+        "name": "use-sidecar",
+        "version": "1.1.3",
+        "integrity": "sha512-Fedw0aZvkhynoPYlA5WXrMCAMm+nSWdZt6lzJQ7Ok8S6Q+VsHmHpRWndVRJ8Be0ZbkfPc5LRYH+5XrzXcEeLRQ=="
+      },
+      "node_modules/victory-vendor": {
+        "name": "victory-vendor",
+        "version": "36.9.2",
+        "integrity": "sha512-PnpQQMuxlwYdocC8fIJqVXvkeViHYzotI+NJrCuav0ZYFoq912ZHBk3mCeuj+5/VpodOjPe1z0Fk2ihgzlXqjQ=="
+      }
+    }
+  },
+  "files": {
+    "@radix-ui_react-avatar.js": "e663d71ba12101b0b84072b79f2bb5fe4cc9733aad2b4544862201638e860452",
+    "@radix-ui_react-dialog.js": "af972a758641967445c28c367c6831795e96c9fe9178b67866f98435daef8b73",
+    "@radix-ui_react-popover.js": "346aab8d14d43b421743e9c98a06badaca33187b7ea5d3371f51363c9026c417",
+    "@radix-ui_react-separator.js": "f7a39e17b1e645ec85a38fca31b2c07614a3814bd08c5ef181f1bff7951b6951",
+    "@radix-ui_react-tabs.js": "cc2123b40b4531e2d74f19300d6b61d8691fb2f699c604a94598a52cf759dc96",
+    "@radix-ui_react-tooltip.js": "fd69777e89ffbee4f71f480a4734fae4a7372662bf249b00e3dcd6e5c36002e8",
+    "chunk-26NIZQVY.js": "34f59eadb5da542e89bf0098dd853e7a6bc35fa11312831d003e7997c6e2ccd8",
+    "chunk-2PZPLK66.js": "87e835b65b5955ac8d5b96c6e4413cca9201d60482a61fdf0fa41373675d0951",
+    "chunk-5Q3NK5JI.js": "17f3b72df6d3fdcb69b1474d1335293ff357d8318b41cb62a2b2f26f89f8bfb9",
+    "chunk-7MD3XRKJ.js": "abb9a4212d6481ebd2dc35d76597af03ea41dee004bd410e1196c71e07f2a241",
+    "chunk-7QDRXVVW.js": "dffd7ce89fb0a424ab7e319eaf01cf43ae8169d162dd6f05cf4e60280ea92135",
+    "chunk-B6RZUXIV.js": "3c50035e5a240a4140c0c1a7be3e8f59e44d98c8d49e536bfdc6145dd1d889be",
+    "chunk-D36V5OWS.js": "fe2541d1eb23a38e70806354363d2dd5966c3588740d67b4d5b14d14ab190aba",
+    "chunk-DF77LCRE.js": "6c5ba4e77ac3b8dcb97e9907820f6c8e4ad95ac834270900231fdd5015bf367c",
+    "chunk-ET4OGQ4Z.js": "12eca7862141a8628b4ff62e944eb1eaaa9ec3b5830c94eb1f0bd905768de1e6",
+    "chunk-IA6IMTXJ.js": "6152d0a83d6a44b04105b24db5074887c70001b91f39779c77b357c551b0e9a8",
+    "chunk-IYWUY3VA.js": "71e9c1cf64534cc04a517255e6ee77a7f5aaebbd098e56621761fe103d514dbd",
+    "clsx.js": "9036b154094717b8749394fcfdf8bef941bd7dad7eaec7cbba284e3ffa22ff8b",
+    "framer-motion.js": "e41734258c1a691a0cad4dfdeccbb6f1959cc4b49d279f150b67a49cc0853c13",
+    "LICENSES.txt": "51a540b8c243ce229e3affcb4643610f7fd78bbfcf44162437ef895a62b8b27b",
+    "lucide-react.js": "662dcf460bb15ac8841068805400cceba358e138ef2e8fc23bcc67657ebbc5fe",
+    "react_jsx-dev-runtime.js": "21438af3ddc76f5bd6464f6ef62ae38226bb30e6d25ee9242a50bee000c275d8",
+    "react_jsx-runtime.js": "2faeafbec0286e702564d504effa8d6503ffff258d5d994568fdb7e693036c02",
+    "react-dom_client.js": "1e8e93db97235ceb63bd19a6e78867083320b3c5caf7b04724c6d2709a857522",
+    "react-dom.js": "a69b2992b1d9d00b93faefe6cc93a520d12620c4594b9b7652b126d7beaec74c",
+    "react-router-dom.js": "facb11bed849a7547d304782c2f2bb5ed7c1c15a26b31526ec8b099d4c657f8b",
+    "react.js": "3679938e9aea99657822384cb5e551b06c518ffca741ea1c35759d2b4af39a7d",
+    "recharts.js": "86c6eeca6c0f4e194c086cca256630cf141b56e5ab9ee565d1932df1d3fdae4a",
+    "tailwind-merge.js": "80847d66d3e33fdfec5396ec1d4f57e5145d3bbb884e3fd93ffdffb720fede30"
+  }
+}
