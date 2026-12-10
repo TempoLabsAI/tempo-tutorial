@@ -86,16 +86,6 @@ test("the PR check rejects new libraries and new library subpaths", async () => 
   } finally { await fs.rm(probe, { force: true }); }
 });
 
-test("the workflow checks every pull request and never pushes to main", async () => {
-  const workflow = await fs.readFile(path.join(root, ".github/workflows/prebuilt-libraries.yml"), "utf8");
-  assert.match(workflow, /- tempo\/App\.tsx/);
-  assert.match(workflow, /- tempo\/main\.tsx/);
-  assert.match(workflow, /node-version: 24\.15\.0/);
-  assert.match(workflow, /npm run prebuilt:check/);
-  // main is protected: the rebuilt files arrive in pull requests (CLAUDE.md).
-  assert.doesNotMatch(workflow, /git push|contents: write|prebuilt:generate/);
-});
-
 test("agent instructions tell every pull request to rebuild", async () => {
   const [claude, agents] = await Promise.all(
     ["CLAUDE.md", "AGENTS.md"].map((name) => fs.readFile(path.join(root, name), "utf8")),

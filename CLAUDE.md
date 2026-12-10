@@ -19,9 +19,9 @@ sample app. Most of the time step 3 changes nothing.
 
 Why: Tempo shows these canvases from the files in `tempo/prebuilt/` while npm
 install is still running. If they do not match the libraries the code imports,
-new users wait for the full install instead. The `Prebuilt libraries` check
-fails a pull request whose files are out of date, and `main` only accepts pull
-requests.
+new users wait for the full install instead. No workflow rebuilds or checks
+these files, so this step is the only thing keeping them current. Before you
+finish, `npm run prebuilt:check` must pass.
 
 Other rules for this repository:
 
