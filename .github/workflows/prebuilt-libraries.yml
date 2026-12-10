@@ -36,33 +36,20 @@ jobs:
         working-directory: tempo
       - run: npm run prebuilt:check
       - run: node --test scripts/prebuilt.test.mjs
-  refresh:
-    concurrency:
-      group: tutorial-prebuilt-refresh
-      cancel-in-progress: false
+  # main is protected, so nothing is pushed here. Every pull request carries its
+  # own rebuilt files (see CLAUDE.md); this job turns main red if a direct push
+  # ever leaves them out of date. Tempo then falls back to waiting for npm
+  # install, so users are slower but nothing breaks.
+  verify-main:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 24.15.0
       - run: npm ci
       - run: npm ci
         working-directory: tempo
-      - run: npm run prebuilt:generate
+      - run: npm run prebuilt:check
       - run: node --test scripts/prebuilt.test.mjs
-      - name: Commit refreshed library files
-        shell: bash
-        run: |
-          if git diff --quiet -- tempo/prebuilt; then exit 0; fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add tempo/prebuilt
-          git -c core.hooksPath=/dev/null commit -m 'Refresh prebuilt tutorial libraries' \
-            -m 'Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>'
-          git push origin HEAD:main
