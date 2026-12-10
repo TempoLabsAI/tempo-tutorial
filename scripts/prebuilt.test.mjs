@@ -86,11 +86,10 @@ test("the PR check rejects new libraries and new library subpaths", async () => 
   } finally { await fs.rm(probe, { force: true }); }
 });
 
-test("refresh covers host entrypoints and serializes pinned-node updates", async () => {
-  const workflow = await fs.readFile(path.join(root, ".github/workflows/prebuilt-libraries.yml"), "utf8");
-  assert.match(workflow, /- tempo\/App\.tsx/);
-  assert.match(workflow, /- tempo\/main\.tsx/);
-  assert.match(workflow, /group: tutorial-prebuilt-refresh/);
-  assert.match(workflow, /cancel-in-progress: false/);
-  assert.match(workflow, /node-version: 24\.15\.0/);
+test("agent instructions tell every pull request to rebuild", async () => {
+  const [claude, agents] = await Promise.all(
+    ["CLAUDE.md", "AGENTS.md"].map((name) => fs.readFile(path.join(root, name), "utf8")),
+  );
+  assert.equal(claude, agents);
+  assert.match(claude, /npm run prebuilt:generate/);
 });

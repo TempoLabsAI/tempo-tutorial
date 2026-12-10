@@ -205,14 +205,15 @@ here. Older Tempo releases ignore this directory.
 
 Run `npm ci` in both the root and `tempo/`, then `npm run prebuilt:generate` after
 changing library dependencies. `npm run prebuilt:check` verifies the committed
-files. PR checks run on Linux, macOS and Windows; changes to package manifests, lockfiles, relevant source imports or host config on
-`main` automatically regenerate and commit the files. The manifest records only
+files. Every pull request runs `npm run prebuilt:generate` and commits the result
+(see `CLAUDE.md`). No workflow rebuilds or checks them: the agent or person opening
+the pull request does. The manifest records only
 bundled packages, so an SDK-only update does not invalidate the libraries. The
 matching SDK and canvas build tools come from Tempo. npm install remains the
 source of truth for running the app and project commands.
 
 
 The manifest also pins `tempo/vite.config.ts`; a user-edited host config uses the
-ordinary installed host. Source checks reject libraries and subpaths missing
-from the committed bundle. Generated files are marked for GitHub and excluded
+ordinary installed host. `npm run prebuilt:check` rejects libraries and subpaths
+missing from the committed bundle. Generated files are marked for GitHub and excluded
 from agent code search; Tailwind explicitly excludes their directory.
